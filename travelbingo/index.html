@@ -88,7 +88,7 @@ details{border-top:1px solid var(--bh);padding:4px 0}details:last-of-type{border
 <li>Wir gleichen die Bestellungen mit der Teilnehmerliste ab. Lose von Personen ohne Ticket sind ungültig und nehmen nicht an der Ziehung teil. Bereits gezahlte Beträge erstatten wir.</li>
 <li>Link und Zugangscode dürfen nicht weitergegeben oder veröffentlicht werden.</li>
 <li>Ein Los kostet 5 €. Je 20 gekaufte Lose gibt es 5 dazu, für weitere 10 gekaufte Lose 2.</li>
-<li>An der Ziehung nehmen alle Lose teil, deren Betrag bis Samstag, 16.01.2027, 09:30 Uhr auf dem Konto von Round Table Deutschland eingegangen ist.</li>
+<li>An der Ziehung nehmen alle Lose teil, deren Betrag bis Samstag, 16.01.2027, 09:30 Uhr auf dem Konto von Round Table Deutschland eingegangen ist. Bitte überweise per Echtzeitüberweisung. Später eingegangene Zahlungen nehmen nicht teil.</li>
 <li>Gezogen wird per Zufall aus allen bezahlten Losen: zuerst die Reise nach Trinidad &amp; Tobago, dann die nach Tunesien. Jede Person kann nur eine Reise gewinnen.</li>
 <li>Enthalten sind die oben genannten Leistungen. Flugkosten über 500 € und persönliche Ausgaben trägt der Gewinner.</li>
 <li>Die Termine legen die gastgebenden Assoziationen fest. Sie können sich noch ändern.</li></ul></details>
@@ -102,8 +102,8 @@ details{border-top:1px solid var(--bh);padding:4px 0}details:last-of-type{border
 @media(max-width:640px){.pay{grid-template-columns:minmax(0,1fr)}.qr{max-width:260px;order:2}}</style>
 <h1 id="ph" tabindex="-1">Jetzt noch bezahlen</h1>
 <p class="lead" id="pt"></p>
+<p class="lead">Bitte überweise immer per <b>Echtzeitüberweisung</b>, damit wir deine Zahlung direkt zuordnen können. Das Geld muss bis <b>Samstag, 16.01.2027, 09:30 Uhr</b> auf unserem Konto sein.</p>
 <div class="pay"><div class="qr"><div id="qr"></div><p>GiroCode mit der Banking-App scannen</p></div><div id="rows"></div></div>
-<p class="lead">Deine Lose zählen, wenn das Geld bis <b>16.01.2027, 09:30 Uhr</b> auf dem Konto ist. Kurz vor Schluss bitte per Echtzeitüberweisung.</p>
 <p><button type="button" id="nochmal">Weitere Lose kaufen</button></p>
 </main>
 
@@ -195,7 +195,7 @@ $('f').onsubmit = async e => {
 };
 function zahlen(o) {
   const zweck = o.id + ' Travelbingo', iban = CFG.IBAN.replace(/(.{4})(?=.)/g, '$1 ');
-  $('pt').textContent = o.vorname + ', ' + lose(o.lose) + (o.lose === 1 ? ' ist' : ' sind') + ' für dich reserviert (' + (o.lose === 1 ? 'Nummer ' + o.von : 'Nummern ' + o.von + ' bis ' + o.bis) + '). Mit deiner Überweisung ' + (o.lose === 1 ? 'nimmt es' : 'nehmen sie') + ' an der Ziehung teil.';
+  $('pt').textContent = o.vorname + ', ' + lose(o.lose) + (o.lose === 1 ? ' ist' : ' sind') + ' für dich reserviert (' + (o.lose === 1 ? 'Nummer ' + o.von : 'Nummern ' + o.von + ' bis ' + o.bis) + '). Überweise jetzt, damit du an der Ziehung teilnimmst.';
   const q = qrcode(0, 'M');
   q.addData(['BCD','002','1','SCT','',CFG.EMPFAENGER,CFG.IBAN,'EUR' + Number(o.betrag).toFixed(2),'','',zweck].join('\n'));
   q.make(); $('qr').innerHTML = q.createSvgTag({cellSize:4, margin:16, scalable:true});
