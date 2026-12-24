@@ -39,7 +39,7 @@ label{display:grid;gap:4px;font-weight:600;align-content:start}.err{font-weight:
 </div>
 <div class="both"><h2>Das gilt für beide Reisen</h2><div class="two">
 <div><h3>Das zahlt RTD:</h3><ul><li>Registrierung für das AGM</li><li>eine Pre-Tour nach Wahl</li><li>Hotelübernachtung</li><li>500 € Zuschuss zum Flug</li></ul></div>
-<div><h3>Das zahlst du:</h3><ul><li>den Teil des Flugpreises über 500 €</li><li>dein Taschengeld für die Bar</li></ul></div>
+<div><h3>Das zahlst du:</h3><ul><li>den Teil des Flugpreises über 500 €</li><li>deine persönlichen Ausgaben</li></ul></div>
 </div></div>
 
 <section id="zu" hidden><h2>Der Losverkauf ist beendet</h2><p>Danke fürs Mitmachen. Die zwei Gewinner ziehen wir am Samstag, 16.01.2027, im Meeting auf der FUNTA/CULA in Bielefeld.</p></section>
@@ -68,8 +68,8 @@ details{border-top:1px solid var(--bh);padding:4px 0}details:last-of-type{border
 <div class="fg">
 <label>Vorname<input id="vorname" autocomplete="given-name" maxlength="60" required></label>
 <label>Nachname<input id="nachname" autocomplete="family-name" maxlength="60" required></label>
-<label>Tischnummer<input id="tischnr" maxlength="10" autocapitalize="characters" placeholder="z. B. RT44 oder LC144" required></label>
-<label>Tischname<input id="tischname" maxlength="60" placeholder="z. B. Berlin" required></label>
+<label>Clubnummer<input id="tischnr" maxlength="10" autocapitalize="characters" placeholder="z. B. RT44 oder LC144" required></label>
+<label>Clubname<input id="tischname" maxlength="60" placeholder="z. B. Berlin" required></label>
 <label>E-Mail<input id="email" type="email" autocomplete="email" maxlength="120" required></label>
 <label>Handynummer (freiwillig)<input id="telefon" type="tel" autocomplete="tel" maxlength="40"></label>
 <label>Zugangscode<input id="code" autocomplete="off" autocapitalize="characters" maxlength="20" placeholder="steht in deiner Einladung" required></label>
@@ -126,12 +126,12 @@ textarea{width:100%;min-height:110px;font:15px/1.4 NS,Arial,sans-serif;padding:1
 <div class="kz" id="kz"></div>
 <section><h2>Ziehung</h2><p id="zi"></p><div class="dr" id="dr"></div><div id="zp"></div></section>
 <section><div class="top"><h2>Bestellungen</h2><button type="button" id="neu">Aktualisieren</button></div>
-<div class="fl"><input id="such" type="search" placeholder="Name, Tisch, Mail oder Nummer suchen" aria-label="Bestellungen durchsuchen"><div class="seg" id="seg"></div></div>
-<table id="tab"><thead><tr><th>Nummer</th><th>Status</th><th>Name</th><th>Tisch</th><th class="r">Lose</th><th class="r">Betrag</th><th></th></tr></thead><tbody id="tb"></tbody></table><p id="leer" hidden>Keine Bestellung gefunden.</p></section>
+<div class="fl"><input id="such" type="search" placeholder="Name, Club, Mail oder Nummer suchen" aria-label="Bestellungen durchsuchen"><div class="seg" id="seg"></div></div>
+<table id="tab"><thead><tr><th>Nummer</th><th>Status</th><th>Name</th><th>Club</th><th class="r">Lose</th><th class="r">Betrag</th><th></th></tr></thead><tbody id="tb"></tbody></table><p id="leer" hidden>Keine Bestellung gefunden.</p></section>
 <section><h2>Zahlungen abgleichen</h2><p>Umsätze aus dem Banking kopieren und einfügen, eine Zahlung pro Zeile. Erkannt wird, was Bestellnummer und passenden Betrag enthält.</p>
 <textarea id="bank" aria-label="Kontoumsätze" placeholder="16.01.2027; Max Muster; TB27-0005 Travelbingo; 50,00"></textarea>
 <p><button type="button" id="pruef">Zahlungen prüfen</button></p><div id="erg"></div></section>
-<section><h2>Bezahlte Lose nach Tisch</h2><div id="bars"></div></section>
+<section><h2>Bezahlte Lose nach Club</h2><div id="bars"></div></section>
 </div></main>
 
 <style>#show{position:fixed;inset:0;z-index:9;background:var(--b);color:#fff;display:grid;place-content:center;justify-items:center;text-align:center;gap:18px;padding:24px;overflow:auto}#show h2{color:var(--y);font-size:clamp(26px,5vw,56px);margin:0}#show .n{font-size:clamp(38px,9vw,120px);font-weight:800;line-height:1.05;min-height:2.1em;display:grid;place-items:center;max-width:94vw;overflow-wrap:anywhere}#show p{font-size:clamp(20px,3vw,36px);margin:0;min-height:1.5em}#show.fin .n{color:var(--y)}</style>
@@ -183,8 +183,8 @@ $('f').onsubmit = async e => {
   if (!(d.anzahl >= 1 && d.anzahl <= 10000)) return stop('anzahl', 'Bitte prüfe die Anzahl der Lose.');
   if (!d.vorname) return stop('vorname', 'Bitte gib deinen Vornamen an.');
   if (!d.nachname) return stop('nachname', 'Bitte gib deinen Nachnamen an.');
-  if (!d.tischnr) return stop('tischnr', 'Bitte gib deine Tischnummer an, z. B. RT44 oder LC144.');
-  if (!d.tischname) return stop('tischname', 'Bitte gib den Namen deines Tisches an.');
+  if (!d.tischnr) return stop('tischnr', 'Bitte gib deine Clubnummer an, z. B. RT44 oder LC144.');
+  if (!d.tischname) return stop('tischname', 'Bitte gib den Namen deines Clubs an.');
   if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(d.email)) return stop('email', 'Bitte prüfe deine E-Mail-Adresse.');
   if (!d.code) return stop('code', 'Bitte gib den Zugangscode aus deiner Einladung ein.');
   if (!d.ticket) return stop('ticket', 'Bitte bestätige, dass du Mitglied in einem der vier Clubs bist.');
@@ -226,7 +226,7 @@ function malen() {
   const frei = DEMO || Date.now() >= schluss;
   $('zi').textContent = frei ? (of.length ? of.length + (of.length === 1 ? ' offene Bestellung nimmt' : ' offene Bestellungen nehmen') + ' nicht teil (' + lose(add(of, 'lose')) + '). Nach der ersten Ziehung lassen sich Zahlungen nicht mehr ändern.' : 'Alle Bestellungen sind geklärt.') : 'Möglich ab Losschluss am 16.01.2027 um 09:30 Uhr.';
   $('dr').innerHTML = GEW.map((g, i) => { const z = gueltig(g), vor = i === 0 || gueltig(GEW[0]);
-    return `<article><h3>${esc(g)}</h3>` + (z ? `<div class="w">${esc(z.name)}</div><p>Tisch ${esc(z.tisch)}, Los ${esc(z.los)}</p><button type="button" data-neu="${i}">Neu ziehen …</button><form data-gf="${i}" hidden><label>Grund für die neue Ziehung<input id="grund${i}" maxlength="200" placeholder="z. B. kann nicht reisen"></label><button class="go" style="margin-top:10px">Gewinner ersetzen</button></form>`
+    return `<article><h3>${esc(g)}</h3>` + (z ? `<div class="w">${esc(z.name)}</div><p>${esc(z.tisch)}, Los ${esc(z.los)}</p><button type="button" data-neu="${i}">Neu ziehen …</button><form data-gf="${i}" hidden><label>Grund für die neue Ziehung<input id="grund${i}" maxlength="200" placeholder="z. B. kann nicht reisen"></label><button class="go" style="margin-top:10px">Gewinner ersetzen</button></form>`
       : `<p>Noch nicht gezogen.</p><button type="button" class="go" data-z="${i}" ${frei && vor && bz.length ? '' : 'disabled'}>Gewinner ziehen</button>`) + '</article>'; }).join('');
   const alt = D.ziehungen.filter(z => z.gueltig !== true);
   $('zp').innerHTML = alt.map(z => `<p>Ersetzt: ${esc(z.name)}, ${esc(z.tisch)} (${esc(z.gewinn)}). Grund: ${esc(z.grund)}</p>`).join('');
