@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Travelbingo 2027</title>
-<meta name="claude:search" content="Internes Losformular für das Travelbingo 2027 von Round Table Deutschland, nur für Mitglieder mit Ticket zur FUNTA/CULA: Zugangscode eingeben, Lose wählen, Kontaktdaten eingeben, per GiroCode bezahlen. Mit Auswertung der Bestellungen und Ziehung der zwei Reisen nach Trinidad & Tobago und Tunesien. Blau-gelbes Vereinsformular, auch Tombola, Verlosung oder Gewinnspiel.">
+<meta name="claude:search" content="Internes Losformular für das Travelbingo 2027 von Round Table Deutschland, nur für Mitglieder von Round Table, Old Table, Ladies Circle und Agora Club Tangent: Zugangscode eingeben, Lose wählen, Kontaktdaten eingeben, per GiroCode bezahlen. Mit Auswertung der Bestellungen und Ziehung der zwei Reisen nach Trinidad & Tobago und Tunesien. Blau-gelbes Vereinsformular, auch Tombola, Verlosung oder Gewinnspiel.">
 <meta name="robots" content="noindex,nofollow">
 <style>
 :root{color-scheme:light;--b:#3B79A3;--bh:#6C97BA;--y:#F3CD00;--t:#eef4f9}
@@ -28,21 +28,21 @@ label{display:grid;gap:4px;font-weight:600;align-content:start}.err{font-weight:
 .trips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
 .trips div{background:var(--b);color:#fff;padding:22px 20px;border-bottom:6px solid var(--y)}
 .trips h2{color:var(--y);font-size:clamp(22px,4vw,32px);margin:0 0 6px}.trips p{margin:0}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px;margin-top:22px}.two ul{margin:6px 0 0;padding-left:20px}.two h3{margin:0;color:var(--b);font-size:18px}.two p{margin:6px 0 0}
-@media(max-width:600px){.trips,.two{grid-template-columns:minmax(0,1fr)}}
+.both{background:var(--t);padding:20px;margin-top:12px}.both h2{margin:0 0 12px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.two>div+div{padding-left:20px}.two ul{margin:4px 0 0;padding-left:20px}.two h3{margin:0;font-size:17px}
+@media(max-width:600px){.trips,.two{grid-template-columns:minmax(0,1fr)}.two>div+div{padding-left:0}}
 </style>
 <h1>Travelbingo 2027</h1>
-<p class="lead">Sichere dir Lose für zwei internationale AGMs. Losverkauf bis <b>Samstag, 16.01.2027, 09:30 Uhr</b>, die Gewinner geben wir auf der FUNTA/CULA in Bielefeld bekannt. <span id="rest"></span></p>
+<p class="lead">Mit etwas Losglück fliegst du 2027 zum AGM nach Trinidad &amp; Tobago oder Tunesien. Deine Lose bekommst du hier bis <b>Samstag, 16.01.2027, um 09:30 Uhr</b><span id="rest"></span>. Am selben Tag ziehen wir im Meeting auf der FUNTA/CULA in Bielefeld die zwei Gewinner.</p>
 <div class="trips">
-<div><h2>AGM Trinidad &amp; Tobago</h2><p>Voraussichtlich Samstag, 02.10.2027</p></div>
-<div><h2>AGM Tunesien</h2><p>Voraussichtlich Freitag und Samstag, 29. und 30.10.2027</p></div>
+<div><h2>AGM Trinidad &amp; Tobago</h2><p>Voraussichtlich 01.10. bis 03.10.2027</p></div>
+<div><h2>AGM Tunesien</h2><p>Voraussichtlich 29.10. bis 31.10.2027</p></div>
 </div>
-<div class="two">
-<div><h3>Das übernimmt RTD</h3><ul><li>Registrierung zur Veranstaltung</li><li>eine Pre-Tour nach Wahl</li><li>Hotelübernachtung</li><li>500 € Zuschuss zu den Flugkosten</li></ul></div>
-<div><h3>Das zahlst du selbst</h3><p>Flugkosten über 500 € und etwas Taschengeld für die Bar.</p><p>Beide Termine sind von den Gastgebern noch nicht endgültig bestätigt.</p></div>
-</div>
+<div class="both"><h2>Das gilt für beide Reisen</h2><div class="two">
+<div><h3>Das zahlt RTD:</h3><ul><li>Registrierung für das AGM</li><li>eine Pre-Tour nach Wahl</li><li>Hotelübernachtung</li><li>500 € Zuschuss zum Flug</li></ul></div>
+<div><h3>Das zahlst du:</h3><ul><li>den Teil des Flugpreises über 500 €</li><li>dein Taschengeld für die Bar</li></ul></div>
+</div></div>
 
-<section id="zu" hidden><h2>Der Losverkauf ist beendet</h2><p>Danke fürs Mitmachen. Die Gewinner werden auf der FUNTA/CULA bekannt gegeben.</p></section>
+<section id="zu" hidden><h2>Der Losverkauf ist beendet</h2><p>Danke fürs Mitmachen. Die zwei Gewinner ziehen wir am Samstag, 16.01.2027, im Meeting auf der FUNTA/CULA in Bielefeld.</p></section>
 <style>
 .pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .pk button{display:grid;gap:2px;text-align:left;padding:14px;font-weight:400;color:#000;align-content:start}.pk b{font-size:clamp(18px,4.5vw,24px);color:var(--b)}.pk button[aria-pressed=true]{background:var(--t);box-shadow:inset 0 0 0 2px var(--b)}
@@ -68,31 +68,31 @@ details{border-top:1px solid var(--bh);padding:4px 0}details:last-of-type{border
 <div class="fg">
 <label>Vorname<input id="vorname" autocomplete="given-name" maxlength="60" required></label>
 <label>Nachname<input id="nachname" autocomplete="family-name" maxlength="60" required></label>
-<label>Tischnummer<input id="tischnr" inputmode="numeric" maxlength="3" placeholder="z. B. 44" required></label>
+<label>Tischnummer<input id="tischnr" maxlength="10" autocapitalize="characters" placeholder="z. B. RT44 oder LC144" required></label>
 <label>Tischname<input id="tischname" maxlength="60" placeholder="z. B. Berlin" required></label>
 <label>E-Mail<input id="email" type="email" autocomplete="email" maxlength="120" required></label>
 <label>Handynummer (freiwillig)<input id="telefon" type="tel" autocomplete="tel" maxlength="40"></label>
 <label>Zugangscode<input id="code" autocomplete="off" autocapitalize="characters" maxlength="20" placeholder="steht in deiner Einladung" required></label>
 </div>
 <div class="hp" aria-hidden="true"><label>Webseite<input id="web" tabindex="-1" autocomplete="off"></label></div>
-<label class="ck"><input id="ticket" type="checkbox"><span>Ich bin Mitglied bei Round Table, Old Table, Ladies Circle oder Agora Club Tangent und habe ein eigenes Ticket für die FUNTA/CULA 2027 in Bielefeld und kaufe die Lose nur für mich selbst.</span></label>
+<label class="ck"><input id="ticket" type="checkbox"><span>Ich bestätige, dass ich Mitglied bei Round Table, Old Table, Ladies Circle oder Agora Club Tangent bin und die Lose nur für mich selbst kaufe. Ich weiß, dass meine Mitgliedschaft geprüft wird und Lose ohne Mitgliedschaft ungültig sind.</span></label>
 <label class="ck"><input id="ok" type="checkbox"><span>Ich stimme den Teilnahmebedingungen zu und habe die Datenschutzhinweise gelesen.</span></label>
 <p class="err" id="fe" role="alert" hidden></p>
 <button class="p" id="send">Lose verbindlich bestellen</button>
 </section></form>
 <section>
 <details><summary>Teilnahmebedingungen</summary><ul>
-<li>Das Travelbingo ist eine interne, nicht öffentliche Verlosung von Round Table Deutschland im Rahmen der FUNTA/CULA 2027 in Bielefeld.</li>
-<li>Mitmachen können nur Mitglieder von Round Table, Old Table, Ladies Circle und Agora Club Tangent, die selbst ein Ticket für diese Veranstaltung haben. Andere Personen können keine Lose kaufen, auch nicht über ein Mitglied.</li>
+<li>Das Travelbingo ist eine interne, nicht öffentliche Verlosung von Round Table Deutschland. Sie wird nur innerhalb der vier Clubs angeboten und nicht öffentlich beworben.</li>
+<li>Mitmachen können nur Mitglieder von Round Table, Old Table, Ladies Circle und Agora Club Tangent. Ein Ticket für die FUNTA/CULA ist nicht nötig. Andere Personen können keine Lose kaufen, auch nicht über ein Mitglied.</li>
 <li>Lose gelten nur für die Person, auf deren Namen sie bestellt sind, und sind nicht übertragbar.</li>
-<li>Wir gleichen die Bestellungen mit der Teilnehmerliste ab. Lose von Personen ohne Ticket sind ungültig und nehmen nicht an der Ziehung teil. Bereits gezahlte Beträge erstatten wir.</li>
-<li>Link und Zugangscode dürfen nicht weitergegeben oder veröffentlicht werden.</li>
+<li>Mit der Bestellung bestätigst du, dass du Mitglied in einem dieser Clubs bist. Wir prüfen das, spätestens bevor wir einen Gewinn vergeben, und können dafür bei dir oder deinem Club nachfragen. Lose von Personen, die kein Mitglied sind, sind ungültig. Bereits gezahlte Beträge erstatten wir, und der Gewinn wird neu gezogen.</li>
+<li>Link und Zugangscode sind nur für Mitglieder dieser vier Clubs bestimmt. Sie dürfen nicht an andere weitergegeben oder veröffentlicht werden.</li>
 <li>Ein Los kostet 5 €. Je 20 gekaufte Lose gibt es 5 dazu, für weitere 10 gekaufte Lose 2.</li>
 <li>An der Ziehung nehmen alle Lose teil, deren Betrag bis Samstag, 16.01.2027, 09:30 Uhr auf dem Konto von Round Table Deutschland eingegangen ist. Bitte überweise per Echtzeitüberweisung. Später eingegangene Zahlungen nehmen nicht teil.</li>
-<li>Gezogen wird per Zufall aus allen bezahlten Losen: zuerst die Reise nach Trinidad &amp; Tobago, dann die nach Tunesien. Jede Person kann nur eine Reise gewinnen.</li>
+<li>Die zwei Gewinner ziehen wir am Samstag, 16.01.2027, im Meeting auf der FUNTA/CULA in Bielefeld, per Zufall aus allen bezahlten Losen: zuerst die Reise nach Trinidad &amp; Tobago, dann die nach Tunesien. Jede Person kann nur eine Reise gewinnen. Du musst bei der Ziehung nicht dabei sein, wir benachrichtigen die Gewinner auch per E-Mail.</li>
 <li>Enthalten sind die oben genannten Leistungen. Flugkosten über 500 € und persönliche Ausgaben trägt der Gewinner.</li>
 <li>Die Termine legen die gastgebenden Assoziationen fest. Sie können sich noch ändern.</li></ul></details>
-<details><summary>Datenschutz</summary><p>Verantwortlich ist Round Table Deutschland, Kontakt: <span class="kontakt"></span>. Wir verarbeiten deine Angaben nur, um deine Lose zu verwalten, deine Teilnahmeberechtigung mit der Teilnehmerliste der FUNTA/CULA abzugleichen, Zahlungen zuzuordnen, die Gewinner zu ziehen und zu benachrichtigen (Art. 6 Abs. 1 lit. b DSGVO). Gespeichert wird in einer Google-Tabelle; dabei können Daten in die USA übertragen werden. Name und Tisch der Gewinner werden auf der FUNTA/CULA genannt, bei der Ziehung können die Namen der Teilnehmer auf der Leinwand zu sehen sein. Wir löschen die Daten, sobald sie für die Abwicklung und gesetzliche Aufbewahrungspflichten nicht mehr nötig sind. Es gelten die Rechte nach Art. 15 bis 21 und 77 DSGVO (u. a. Auskunft, Berichtigung, Löschung, Widerspruch, Beschwerde bei einer Aufsichtsbehörde).</p></details>
+<details><summary>Datenschutz</summary><p>Verantwortlich ist Round Table Deutschland, Kontakt: <span class="kontakt"></span>. Wir verarbeiten deine Angaben nur, um deine Lose zu verwalten, deine Mitgliedschaft zu prüfen (auch durch Rückfrage bei deinem Club), Zahlungen zuzuordnen, die Gewinner zu ziehen und zu benachrichtigen (Art. 6 Abs. 1 lit. b DSGVO). Gespeichert wird in einer Google-Tabelle; dabei können Daten in die USA übertragen werden. Die Namen der Gewinner werden bei der Ziehung im Meeting auf der FUNTA/CULA gezeigt, dabei können die Namen der Teilnehmer auf der Leinwand zu sehen sein. Wir löschen die Daten, sobald sie für die Abwicklung und gesetzliche Aufbewahrungspflichten nicht mehr nötig sind. Es gelten die Rechte nach Art. 15 bis 21 und 77 DSGVO (u. a. Auskunft, Berichtigung, Löschung, Widerspruch, Beschwerde bei einer Aufsichtsbehörde).</p></details>
 <p>Fragen? <span class="kontakt"></span> · <a href="https://www.round-table.de" id="imp">round-table.de</a><span id="alink" hidden> · <a href="#auswertung">Auswertung (nur in der Vorschau sichtbar)</a></span></p>
 </section></main>
 
@@ -177,16 +177,17 @@ $('f').onsubmit = async e => {
   e.preventDefault();
   const d = {a:'bestellen', ref, anzahl:anz(), ok:$('ok').checked, ticket:$('ticket').checked, code:$('code').value.trim(), web:$('web').value};
   for (const k of ['vorname','nachname','email','telefon','tischname']) d[k] = $(k).value.trim();
-  d.tischnr = Number($('tischnr').value.replace(/^\s*RT\s*/i, ''));
+  const tn = $('tischnr').value.trim().toUpperCase().match(/^([A-Z]{1,4})?[\s.-]*0*([1-9]\d{0,2})$/);
+  d.tischnr = tn ? (tn[1] ? tn[1] + ' ' : '') + tn[2] : '';
   const stop = (id, t) => { fehler('fe', t); $(id).focus(); };
   if (!(d.anzahl >= 1 && d.anzahl <= 10000)) return stop('anzahl', 'Bitte prüfe die Anzahl der Lose.');
   if (!d.vorname) return stop('vorname', 'Bitte gib deinen Vornamen an.');
   if (!d.nachname) return stop('nachname', 'Bitte gib deinen Nachnamen an.');
-  if (!(Number.isInteger(d.tischnr) && d.tischnr >= 1)) return stop('tischnr', 'Bitte gib die Nummer deines Tisches an, z. B. 44.');
+  if (!d.tischnr) return stop('tischnr', 'Bitte gib deine Tischnummer an, z. B. RT44 oder LC144.');
   if (!d.tischname) return stop('tischname', 'Bitte gib den Namen deines Tisches an.');
   if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(d.email)) return stop('email', 'Bitte prüfe deine E-Mail-Adresse.');
   if (!d.code) return stop('code', 'Bitte gib den Zugangscode aus deiner Einladung ein.');
-  if (!d.ticket) return stop('ticket', 'Bitte bestätige, dass du Mitglied bist und ein eigenes Ticket hast.');
+  if (!d.ticket) return stop('ticket', 'Bitte bestätige, dass du Mitglied in einem der vier Clubs bist.');
   if (!d.ok) return stop('ok', 'Bitte stimme den Teilnahmebedingungen zu.');
   $('send').disabled = true; $('send').textContent = 'Wird gesendet …';
   try { zahlen((await api(d)).bestellung); }
@@ -207,7 +208,7 @@ $('rows').onclick = async e => { const b = e.target.closest('[data-c]'); if (!b)
 $('nochmal').onclick = () => { ref = uuid(); $('anzahl').value = 10; $('ok').checked = $('ticket').checked = false; summe(); $('pay').hidden = true; $('form').hidden = false; scrollTo(0, 0); };
 function uhr() {
   const ms = schluss - Date.now(), t = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5), zu = ms <= 0;
-  $('rest').textContent = zu ? '' : t > 1 ? 'Noch ' + t + ' Tage.' : h >= 1 ? 'Noch ' + h + (h === 1 ? ' Stunde.' : ' Stunden.') : 'Noch ' + Math.ceil(ms / 6e4) + ' Minuten.';
+  $('rest').textContent = zu ? '' : ' (noch ' + (t > 1 ? t + ' Tage' : h >= 1 ? h + (h === 1 ? ' Stunde' : ' Stunden') : Math.ceil(ms / 6e4) + ' Minuten') + ')';
   $('f').hidden = zu; $('zu').hidden = !zu;
 }
 
@@ -231,15 +232,15 @@ function malen() {
   $('zp').innerHTML = alt.map(z => `<p>Ersetzt: ${esc(z.name)}, ${esc(z.tisch)} (${esc(z.gewinn)}). Grund: ${esc(z.grund)}</p>`).join('');
   $('seg').innerHTML = ['alle','offen','bezahlt','storniert'].map(s => `<button type="button" data-s="${s}" aria-pressed="${s === filter}">${s[0].toUpperCase() + s.slice(1)}</button>`).join('');
   liste();
-  const m = {}; bz.forEach(o => { (m[o.tischnr] ??= {n:'RT ' + o.tischnr + ' ' + o.tischname, l:0}).l += Number(o.lose); });
+  const m = {}; bz.forEach(o => { (m[o.tischnr] ??= {n:o.tischnr + ' ' + o.tischname, l:0}).l += Number(o.lose); });
   const t = Object.values(m).sort((a, b) => b.l - a.l).slice(0, 15);
   $('bars').innerHTML = t.length ? t.map(x => `<div class="bar"><span>${esc(x.n)}</span><i style="width:${x.l / t[0].l * 100}%"></i><b>${zahl(x.l)}</b></div>`).join('') : '<p>Noch keine bezahlten Lose.</p>';
 }
 function liste() {
   const q = $('such').value.trim().toLowerCase(), zu = D.ziehungen.length > 0;
-  const l = D.bestellungen.filter(o => (filter === 'alle' || o.status === filter) && (!q || [o.id, o.vorname, o.nachname, 'RT ' + o.tischnr, 'RT' + o.tischnr, o.tischname, o.email].join(' ').toLowerCase().includes(q))).reverse();
+  const l = D.bestellungen.filter(o => (filter === 'alle' || o.status === filter) && (!q || [o.id, o.vorname, o.nachname, o.tischnr, String(o.tischnr).replace(' ', ''), o.tischname, o.email].join(' ').toLowerCase().includes(q))).reverse();
   $('leer').hidden = l.length > 0;
-  $('tb').innerHTML = l.map(o => `<tr class="${esc(o.status)}"><td>${esc(o.id)}</td><td class="s ${esc(o.status)}">${esc(o.status)}</td><td><b>${esc(o.vorname)} ${esc(o.nachname)}</b><br>${esc(o.email)}</td><td>RT ${esc(o.tischnr)} ${esc(o.tischname)}</td><td class="r">${lose(Number(o.lose))}</td><td class="r">${eur(o.betrag)}</td><td>${zu ? '' : '<div class="act">' + (o.status === 'offen' ? `<button class="p" data-i="${esc(o.id)}" data-w="bezahlt">Bezahlt</button><button data-i="${esc(o.id)}" data-w="storniert">Stornieren</button>` : `<button data-i="${esc(o.id)}" data-w="offen">Auf offen setzen</button>`) + '</div>'}</td></tr>`).join('');
+  $('tb').innerHTML = l.map(o => `<tr class="${esc(o.status)}"><td>${esc(o.id)}</td><td class="s ${esc(o.status)}">${esc(o.status)}</td><td><b>${esc(o.vorname)} ${esc(o.nachname)}</b><br>${esc(o.email)}</td><td>${esc(o.tischnr)} ${esc(o.tischname)}</td><td class="r">${lose(Number(o.lose))}</td><td class="r">${eur(o.betrag)}</td><td>${zu ? '' : '<div class="act">' + (o.status === 'offen' ? `<button class="p" data-i="${esc(o.id)}" data-w="bezahlt">Bezahlt</button><button data-i="${esc(o.id)}" data-w="storniert">Stornieren</button>` : `<button data-i="${esc(o.id)}" data-w="offen">Auf offen setzen</button>`) + '</div>'}</td></tr>`).join('');
 }
 $('such').oninput = liste;
 $('seg').onclick = e => { if (e.target.dataset.s) { filter = e.target.dataset.s; malen(); } };
